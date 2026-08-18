@@ -1,3 +1,5 @@
+// Section 1 - Variables & Operators //
+
 //Q1- BASIC CALCULATOR //
 
 let num1 = 2;
@@ -31,3 +33,96 @@ let percentage = (totalMarks / 300) * 100;
 console.log("Total Marks:- " + totalMarks);
 console.log("Average Marks:- " + averageMarks);
 console.log("Percentage:- " + percentage +"%");
+
+
+// Q4- SHOPPING BILL //
+
+let productPrice = 200 ;
+let quantity = 5 ;
+let discountRate = 0.10 ;
+
+let originalBill = productPrice * quantity ;
+let discountAmount = originalBill * discountRate ;
+let finalBill = originalBill - discountAmount ;
+
+console.log("Original Bill :- " ,originalBill + ".Rs");
+console.log("Discount Amount :- ", discountAmount +".Rs" );
+console.log("Final Bill :- " , finalBill + ".Rs");
+
+//Q5- AREA CALCULATOR //
+
+let length = 10;
+let width = 5;
+
+let areaOfRectangle = length * width ;
+let perimeterOfRectangle = 2 * (length + width) ;
+
+console.log("Length : " , length + "cm");
+console.log("Width :" , width + "cm");
+console.log("Area Of Rectangle :" , areaOfRectangle + "cm");
+console.log("Perimeter Of Rectangle :" , perimeterOfRectangle + "cm");
+
+// Section 2 - Comparison & Logical Operators//
+
+//Q6- EVEN OR ODD //
+
+var a = 10;
+
+if (a%2 ==0) {
+    console.log("Even Number");
+}else {
+    console.log("Odd Number");
+}
+
+//Q7- POSITIVE , NEGATIVE OR ZERO//
+
+const number = 30;
+
+const isPositive = number > 0 && "Positive";
+const isNegative = number < 0 && "Negative";
+const isZero = number === 0 && "Zero";
+
+const result = isPositive || isNegative || isZero ;
+
+console.log(result);
+
+//Q8- GREATER NUMBER//
+
+number1 = 30;
+number2 = 7;
+
+if (number1 > number2) {
+    console.log("First Number Is Greater");
+}else if(number1 < number2) {
+    console.log("Second Number Is Greater");
+}else {
+    console.log("Both Number Are Equal");
+}
+
+//Q9- LARGEST OF THREE NUMBERS//
+
+// largestNo = (num_1 , num_2 ,num_3) 
+
+// largestNo = (7 , 11, 2007)
+
+// {let largest ;
+         
+// if (num_1 >= num_2 && num_1 >= num_3) {
+//     largest = num_1;
+// }else if (num_2 >= num_1 && num_2 >= num_3){
+//     largest = num_2;
+// }else {
+//     largest = num_3;
+// } return largest;}
+
+// console.log("Largest :",largestNo);
+
+//Q10- VOTING ELIHIBILITY //
+
+Age = 18;
+
+if (Age >= 18) {
+    console.log("Eligible To Vote");
+}else{
+    console.log("Not Eligible To Vote");
+}
