@@ -126,3 +126,24 @@ if (Age >= 18) {
 }else{
     console.log("Not Eligible To Vote");
 }
+
+//Q11- DRIVING ELIGIBILITY //
+
+let age = 18;
+const hasLicense = true;
+
+if (age >= 18 && hasLicense) {
+  console.log("The person can drive.");
+} else {
+  console.log("The person cannot drive.");
+}
+
+//Q12- NUMBER RANGE//
+
+let num = 50;
+
+if (num >= 10 && num <= 100) {
+    console.log("Number Is Between 10 To 100");
+}else{
+    console.log("Number Is Not Between 10 To 100");
+}
